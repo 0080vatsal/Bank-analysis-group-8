@@ -9,3 +9,8 @@ openpyxl
 arch
 yfinance
 scipy
+streamlit
+plotly
+pandas
+numpy
+openpyxl
